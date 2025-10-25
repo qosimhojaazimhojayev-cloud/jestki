@@ -1,0 +1,21 @@
+dict1={"ism":"Qosimhoja","yosh":12,"familya":"Azimhohayev","Lasharami":False}
+dict2={"ism":"Saidakmal","yosh":12, "familya":"bilmadim","Lasharami":True}
+# print(dict2)
+# print(dict2["Lasharami"])
+# print(dict2.items())
+# print(dict2.keys())
+# print(dict2.values())
+# print(dict2.fromkeys(["qiyin1","qiyin2","qiyin3"],"vashe qiyin"))
+# print(dict2.popitem())
+# print(dict2)
+# print(dict2.update(dict1))
+# print(dict2)
+dict2["qiyin man uchun"]="vashe qiyin"
+print(dict2)
+print(dict2.get("ism"))
+print(dict2.pop("yosh"))
+print(dict2)
+print(dict2.keys())
+print(dict2.values())
+print(dict2.update(dict1))
+print(dict2)
